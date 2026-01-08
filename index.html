@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ei Zu Zu Maung | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background: #fafafa;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* Navigation */
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #222;
+}
+nav a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #007acc;
+}
+
+/* Hero Section */
+.hero {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+    gap: 40px;
+    padding: 5rem 1rem 2rem;
+    align-items: center;
+}
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #222;
+}
+.hero h1 span {
+    color: #007acc;
+}
+.hero p {
+    margin-top: 1rem;
+    font-size: 1.15rem;
+    color: #444;
+}
+.hero img {
+    width: 260px;
+    border-radius: 16px;
+    object-fit: cover;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* Section Titles */
+section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 3rem 1rem;
+}
+section h2 {
+    font-size: 2.4rem;
+    margin-bottom: 1.4rem;
+    font-weight: 600;
+    color: #007acc;
+}
+
+/* About Me */
+.about-text {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    font-size: 1.05rem;
+}
+
+/* Skills */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 18px;
+}
+.skill {
+    background: #007acc;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    transition: transform 0.3s, background 0.3s;
+}
+.skill:hover {
+    transform: translateY(-5px);
+    background: #005fa3;
+}
+
+/* Projects */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+.project {
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.8rem;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.project:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+}
+.project h3 {
+    font-size: 1.5rem;
+    color: #007acc;
+    margin-bottom: 0.6rem;
+}
+.project p {
+    color: #444;
+    margin-bottom: 1rem;
+}
+.project a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: #007acc;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Contact */
+.contact-box {
+    background: #007acc;
+    color: #fff;
+    padding: 2.5rem;
+    border-radius: 14px;
+    text-align: center;
+}
+.contact-box a {
+    color: #ffd700;
+    font-weight: 600;
+    text-decoration: none;
+}
+.contact-box a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 850px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    nav {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">Ei Zu Zu Maung</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <div>
+        <h1>Hello, I’m <span>Ei Zu Zu Maung</span></h1>
+        <p>I build clean, responsive, and modern web applications that solve real problems and showcase both design and technical skills.</p>
+    </div>
+    <img src="eizu.jpg" alt="Ei Zu Zu Maung">
+</section>
+
+<!-- About Me -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-text">
+        <p>I design and develop intuitive, responsive web applications that help users achieve their goals with ease. I focus on usability, clean code, and modern design principles to create seamless digital experiences that appeal to both clients and potential employers.</p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">PHP & MySQL</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Doctor Appointment System</h3>
+            <p>A PHP & MySQL application where patients can book appointments, doctors manage schedules, and admins oversee operations with role‑based access.</p>
+        </div>
+
+        <div class="project">
+            <h3>Online Banking System</h3>
+            <p>An object‑oriented PHP application for online banking that handles secure login, balance views, transfers, and transaction history with a professional workflow.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+        <p>Email: <a href="mailto:eizuzumaung@gmail.com">eizuzumaung@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/eizuzumaung-ux" target="_blank">github.com/eizuzumaung-ux</a></p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>&copy; 2026 Ei Zu Zu Maung</footer>
+
+</body>
+</html>
